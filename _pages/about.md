@@ -6,7 +6,7 @@ subtitle: Psychology and Mobility Researcher | PhD in Psychological Sciences
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: marilina.jpg
   image_circular: false
   more_info: >
     <p>Télécom Paris</p>
