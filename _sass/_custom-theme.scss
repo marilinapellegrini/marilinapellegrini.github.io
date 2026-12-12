@@ -1,0 +1,13 @@
+// Custom website colors - Light mode
+
+:root {
+  --global-theme-color: #9CA77C;
+  --global-hover-color: #9CA77C;
+}
+
+// Custom website colors - Dark mode
+
+html[data-theme="dark"] {
+  --global-theme-color: #9CA77C;
+  --global-hover-color: #9CA77C;
+}
