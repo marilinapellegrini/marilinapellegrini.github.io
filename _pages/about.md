@@ -32,7 +32,7 @@ I am currently involved in the European research project [i-mobyl](https://www.i
 <!-- within the [INTERACT](https://www.telecom-paris.fr/fr/ecole/departements-enseignement-recherche/sciences-economiques-sociales/structure/interact-sociologie-psychologie-ergonomique) research team. 
 -->
 
-My research and interests focuses on how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.
+My research explores on how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.
 
 ## Research interests
 
