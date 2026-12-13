@@ -53,7 +53,7 @@ h1.post-title span {
 }
 
 
-// PUBLICATIONS - APA STYLE
+// PUBLICATIONS
 
 .publications ol.bibliography {
   list-style: none;
@@ -61,41 +61,57 @@ h1.post-title span {
 }
 
 .apa-publication {
-  margin-bottom: 28px;
   font-family: 'Urbanist', sans-serif;
-  font-size: 17px;
-  line-height: 1.6;
+  margin-bottom: 28px;
+  line-height: 1.5;
 }
 
-.apa-reference {
-  font-weight: 400;
-  margin-bottom: 6px;
+// Article title
+
+.publication-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #6B7954;
+  margin-bottom: 3px;
 }
+
+// Authors
+
+.publication-authors {
+  font-size: 16px;
+  font-weight: 400;
+  color: #333333;
+}
+
+.publication-authors strong {
+  font-weight: 700 !important;
+}
+
+// Journal and year
+
+.publication-journal {
+  font-size: 15px;
+  color: #555555;
+  margin-top: 2px;
+}
+
+// DOI link
 
 .publication-links {
-  display: flex;
-  gap: 16px;
-  margin-top: 5px;
+  margin-top: 4px;
 }
 
 .publication-link {
-  color: #6B7954 !important;
-  font-weight: 700;
   font-size: 14px;
+  font-weight: 700 !important;
+  color: #6B7954 !important;
   text-decoration: none !important;
-  cursor: pointer;
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
 }
 
 .publication-link:hover {
-  color: #505C3D !important;
   text-decoration: underline !important;
 }
 
-.publication-abstract {
-  font-size: 15px;
-  line-height: 1.6;
-  margin-top: 12px;
-  padding: 15px;
-  background-color: #F5F7F2;
-  border-left: 2px solid #6B7954;
-}
