@@ -2,7 +2,7 @@
 layout: about
 title: Bio
 permalink: /
-subtitle: '<strong>Post-doctoral Researcher</strong>'
+subtitle:
 
 profile:
   align: right
