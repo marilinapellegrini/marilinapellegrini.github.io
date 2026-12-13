@@ -115,3 +115,13 @@ h1.post-title span {
   text-decoration: underline !important;
 }
 
+
+// REMOVE FOOTER
+
+footer {
+  display: none !important;
+}
+
+body {
+  padding-bottom: 0 !important;
+}
