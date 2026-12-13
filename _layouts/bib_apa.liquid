@@ -1,0 +1,39 @@
+
+---
+---
+<div class="apa-publication">
+
+  <div class="apa-reference">
+    {{ reference }}
+  </div>
+
+  <div class="publication-links">
+
+    {% if entry.abstract %}
+      <a href="#abstract-{{ entry.key }}"
+         class="publication-link"
+         onclick="var el = document.getElementById('abstract-{{ entry.key }}'); el.hidden = !el.hidden; return false;">
+        ABS
+      </a>
+    {% endif %}
+
+    {% if entry.doi %}
+      <a href="https://doi.org/{{ entry.doi }}"
+         class="publication-link"
+         target="_blank"
+         rel="noopener noreferrer">
+        DOI
+      </a>
+    {% endif %}
+
+  </div>
+
+  {% if entry.abstract %}
+    <div id="abstract-{{ entry.key }}"
+         class="publication-abstract"
+         hidden>
+      {{ entry.abstract }}
+    </div>
+  {% endif %}
+
+</div>
