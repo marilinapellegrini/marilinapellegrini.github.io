@@ -2,7 +2,10 @@
 layout: about
 title: Bio
 permalink: /
-subtitle: subtitle: '<strong>Post-doctoral Researcher</strong> at <a href="https://www.telecom-paris.fr/">Télécom Paris</a>, <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>.'
+subtitle: >-
+  <strong>Post-doctoral Researcher</strong> at
+  <a href="https://www.telecom-paris.fr/">Télécom Paris</a>,
+  <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>.
 
 profile:
   align: right
