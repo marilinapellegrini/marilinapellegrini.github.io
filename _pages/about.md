@@ -2,7 +2,7 @@
 layout: about
 title: Bio
 permalink: /
-subtitle:
+subtitle: ""
 
 profile:
   align: right
