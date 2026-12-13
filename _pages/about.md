@@ -27,12 +27,12 @@ latest_posts:
   limit: 3
 ---
 
-I am a <strong>Post-doctoral Researcher</strong> at [Télécom Paris](https://www.telecom-paris.fr/), [Institut Polytechnique de Paris](https://www.ip-paris.fr/).
+I am a <strong>Post-doctoral Researcher</strong> at [Télécom Paris](https://www.telecom-paris.fr/), [Institut Polytechnique de Paris](https://www.ip-paris.fr/).<br><br>
 I am currently involved in the European research project [i-mobyl](https://www.i-mobyl.eu/), which focuses on promoting inclusive and active mobility among young adolescents.
 <!-- within the [INTERACT](https://www.telecom-paris.fr/fr/ecole/departements-enseignement-recherche/sciences-economiques-sociales/structure/interact-sociologie-psychologie-ergonomique) research team. 
 -->
 
-My research explores on how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.
+My research explores on how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.<br>
 
 ## Research interests
 
@@ -41,9 +41,10 @@ My research explores on how psychological, social, and environmental factors sha
 - Social Sustainability in Transportation
 - Participatory Research Methods
 
+
 ## Education 
 
-PhD in Psychological Sciences
+PhD in Psychological Sciences <br>
 University of Padua, Italy
 
 <!--
