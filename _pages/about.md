@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: Bio
 permalink: /
-subtitle: Post-doctoral Researcher | PhD in Psychological Sciences from the University of Padua
+subtitle: '<strong>Post-doctoral Researcher</strong>'
 
 profile:
   align: right
