@@ -2,7 +2,7 @@
 layout: about
 title: Bio
 permalink: /
-subtitle: '<strong>Post-doctoral Researcher</strong> at [Télécom Paris](https://www.telecom-paris.fr/), [Institut Polytechnique de Paris](https://www.ip-paris.fr/).'
+subtitle: subtitle: '<strong>Post-doctoral Researcher</strong> at <a href="https://www.telecom-paris.fr/">Télécom Paris</a>, <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>.'
 
 profile:
   align: right
@@ -31,7 +31,7 @@ I am currently involved in the European research project [i-mobyl](https://www.i
 <!-- within the [INTERACT](https://www.telecom-paris.fr/fr/ecole/departements-enseignement-recherche/sciences-economiques-sociales/structure/interact-sociologie-psychologie-ergonomique) research team. 
 -->
 
-My research explores on how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.<br>
+My research explores how psychological, social, and environmental factors shape people's everyday experiences and contribute to the development of more sustainable, inclusive, and human-centred mobility systems.<br>
 
 ## Research interests
 
