@@ -27,7 +27,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a Post-doctoral Researcher at [Télécom Paris](https://www.telecom-paris.fr/), [Institut Polytechnique de Paris](https://www.ip-paris.fr/).
+I am a '<strong>Post-doctoral Researcher</strong>' at [Télécom Paris](https://www.telecom-paris.fr/), [Institut Polytechnique de Paris](https://www.ip-paris.fr/).
 I am currently involved in the European research project [i-mobyl](https://www.i-mobyl.eu/), which focuses on promoting inclusive and active mobility among young adolescents.
 <!-- within the [INTERACT](https://www.telecom-paris.fr/fr/ecole/departements-enseignement-recherche/sciences-economiques-sociales/structure/interact-sociologie-psychologie-ergonomique) research team. 
 -->
